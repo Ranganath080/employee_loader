@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<employees>
+  <employee>
+    <id>1</id>
+    <aadhar>123456789012</aadhar>
+    <age>28</age>
+    <salary>45000.00</salary>
+    <gender>M</gender>
+    <firstname>John</firstname>
+    <lastname>Smith</lastname>
+    <address>123 Main St, New York, NY 10001</address>
+    <dob>1995-05-15</dob>
+    <doj>2020-01-10</doj>
+    <active>true</active>
+  </employee>
+  <employee>
+    <id>2</id>
+    <aadhar>123456789013</aadhar>
+    <age>32</age>
+    <salary>55000.50</salary>
+    <gender>F</gender>
+    <firstname>Jane</firstname>
+    <lastname>Johnson</lastname>
+    <address>456 Oak Ave, Los Angeles, CA 90001</address>
+    <dob>1991-08-22</dob>
+    <doj>2019-03-15</doj>
+    <active>true</active>
+  </employee>
+  <employee>
+    <id>3</id>
+    <aadhar>123456789014</aadhar>
+    <age>26</age>
+    <salary>40000.00</salary>
+    <gender>M</gender>
+    <firstname>Michael</firstname>
+    <lastname>Brown</lastname>
+    <address>789 Pine Rd, Chicago, IL 60601</address>
+    <dob>1997-12-03</dob>
+    <doj>2021-06-01</doj>
+    <active>true</active>
+  </employee>
+  <employee>
+    <id>4</id>
+    <aadhar>123456789015</aadhar>
+    <age>29</age>
+    <salary>48500.75</salary>
+    <gender>F</gender>
+    <firstname>Sarah</firstname>
+    <lastname>Davis</lastname>
+    <address>321 Elm St, Houston, TX 77001</address>
+    <dob>1994-03-18</dob>
+    <doj>2020-09-20</doj>
+    <active>true</active>
+  </employee>
+  <employee>
+    <id>5</id>
+    <aadhar>123456789016</aadhar>
+    <age>35</age>
+    <salary>62000.00</salary>
+    <gender>M</gender>
+    <firstname>James</firstname>
+    <lastname>Wilson</lastname>
+    <address>654 Maple Dr, Phoenix, AZ 85001</address>
+    <dob>1988-11-07</dob>
+    <doj>2018-02-14</doj>
+    <active>false</active>
+  </employee>
+</employees>

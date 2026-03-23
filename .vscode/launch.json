@@ -1,0 +1,116 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "ETL: CSV Files",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/src/main.py",
+            "console": "integratedTerminal",
+            "args": [
+                "--input-location",
+                "${workspaceFolder}/test_data",
+                "--output-location",
+                "${workspaceFolder}/output",
+                "--file-type",
+                "csv",
+                "--db-host",
+                "localhost",
+                "--db-port",
+                "5432",
+                "--db-user",
+                "admin",
+                "--db-password",
+                "admin",
+                "--db-name",
+                "app_db",
+                "--db-table",
+                "employee"
+            ]
+        },
+        {
+            "name": "ETL: JSON Files",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/src/main.py",
+            "console": "integratedTerminal",
+            "args": [
+                "--input-location",
+                "${workspaceFolder}/test_data",
+                "--output-location",
+                "${workspaceFolder}/output",
+                "--file-type",
+                "json",
+                "--db-host",
+                "localhost",
+                "--db-port",
+                "5432",
+                "--db-user",
+                "admin",
+                "--db-password",
+                "admin",
+                "--db-name",
+                "app_db",
+                "--db-table",
+                "employee"
+            ]
+        },
+        {
+            "name": "ETL: XML Files",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/src/main.py",
+            "console": "integratedTerminal",
+            "args": [
+                "--input-location",
+                "${workspaceFolder}/test_data",
+                "--output-location",
+                "${workspaceFolder}/output",
+                "--file-type",
+                "xml",
+                "--db-host",
+                "localhost",
+                "--db-port",
+                "5432",
+                "--db-user",
+                "admin",
+                "--db-password",
+                "admin",
+                "--db-name",
+                "app_db",
+                "--db-table",
+                "employee"
+            ]
+        },
+        {
+            "name": "ETL: Parquet Files",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/src/main.py",
+            "console": "integratedTerminal",
+            "args": [
+                "--input-location",
+                "${workspaceFolder}/test_data",
+                "--output-location",
+                "${workspaceFolder}/output",
+                "--file-type",
+                "parquet",
+                "--db-host",
+                "localhost",
+                "--db-port",
+                "5432",
+                "--db-user",
+                "admin",
+                "--db-password",
+                "admin",
+                "--db-name",
+                "app_db",
+                "--db-table",
+                "employee"
+            ]
+        }
+    ]
+}

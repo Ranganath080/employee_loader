@@ -1,0 +1,67 @@
+[
+  {
+    "id": 1,
+    "aadhar": 123456789012,
+    "age": 28,
+    "salary": 45000.00,
+    "gender": "M",
+    "firstname": "John",
+    "lastname": "Smith",
+    "address": "123 Main St, New York, NY 10001",
+    "dob": "1995-05-15",
+    "doj": "2020-01-10",
+    "active": true
+  },
+  {
+    "id": 2,
+    "aadhar": 123456789013,
+    "age": 32,
+    "salary": 55000.50,
+    "gender": "F",
+    "firstname": "Jane",
+    "lastname": "Johnson",
+    "address": "456 Oak Ave, Los Angeles, CA 90001",
+    "dob": "1991-08-22",
+    "doj": "2019-03-15",
+    "active": true
+  },
+  {
+    "id": 3,
+    "aadhar": 123456789014,
+    "age": 26,
+    "salary": 40000.00,
+    "gender": "M",
+    "firstname": "Michael",
+    "lastname": "Brown",
+    "address": "789 Pine Rd, Chicago, IL 60601",
+    "dob": "1997-12-03",
+    "doj": "2021-06-01",
+    "active": true
+  },
+  {
+    "id": 4,
+    "aadhar": 123456789015,
+    "age": 29,
+    "salary": 48500.75,
+    "gender": "F",
+    "firstname": "Sarah",
+    "lastname": "Davis",
+    "address": "321 Elm St, Houston, TX 77001",
+    "dob": "1994-03-18",
+    "doj": "2020-09-20",
+    "active": true
+  },
+  {
+    "id": 5,
+    "aadhar": 123456789016,
+    "age": 35,
+    "salary": 62000.00,
+    "gender": "M",
+    "firstname": "James",
+    "lastname": "Wilson",
+    "address": "654 Maple Dr, Phoenix, AZ 85001",
+    "dob": "1988-11-07",
+    "doj": "2018-02-14",
+    "active": false
+  }
+]
