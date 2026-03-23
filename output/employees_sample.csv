@@ -1,0 +1,6 @@
+id,aadhar,age,salary,gender,firstname,lastname,address,dob,doj,active
+1,123456789012,28,45000.0,M,John,Smith,123 Main St,1995-05-15,2020-01-10,True
+2,123456789013,32,55000.5,F,Jane,Johnson,456 Oak Ave,1991-08-22,2019-03-15,True
+3,123456789014,26,40000.0,M,Michael,Brown,789 Pine Rd,1997-12-03,2021-06-01,True
+4,123456789015,29,48500.75,F,Sarah,Davis,321 Elm St,1994-03-18,2020-09-20,True
+5,123456789016,35,62000.0,M,James,Wilson,654 Maple Dr,1988-11-07,2018-02-14,False

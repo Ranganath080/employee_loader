@@ -85,7 +85,7 @@ def extract_file_bytes(file_path: Path) -> bytes:
 def transform_to_dataframe(file_path: Path) -> Optional[pd.DataFrame]:
     """
     Read file into a pandas DataFrame based on file extension.
-    
+
     Supported formats:
     - CSV (.csv)
     - JSON (.json)
@@ -141,7 +141,12 @@ def transform_to_dataframe(file_path: Path) -> Optional[pd.DataFrame]:
 
 
 def transform_connection_string(
-    host: str, port: int, user: str, password: str, database: str
+    host: str,
+    port: int,
+    user: str,
+    password: str,
+    database: str,
+    driver: str = "PostgreSQL Unicode",
 ) -> str:
     """
     Build pyodbc connection string for PostgreSQL.
@@ -152,11 +157,12 @@ def transform_connection_string(
         user: Database user
         password: Database password
         database: Database name
+        driver: ODBC driver name (default: PostgreSQL Unicode)
 
     Returns:
         pyodbc connection string
     """
-    return f"Driver={{PostgreSQL Unicode}};Server={host};Port={port};Database={database};UID={user};PWD={password};"
+    return f"Driver={{{driver}}};Server={host};Port={port};Database={database};UID={user};PWD={password};"
 
 
 def load_employee_data(
@@ -431,8 +437,35 @@ def main():
         formatter_class=argparse.RawDescriptionHelpFormatter,
         epilog="""
 Examples:
-  python main.py --input-location \\\\\\\\server\\\\share\\\\input --file-type csv
-  python main.py --input-location \\\\\\\\server\\\\share\\\\input --output-location \\\\\\\\server\\\\share\\\\output --file-type csv
+  # Load CSV files to PostgreSQL
+  python main.py \\
+    --input-location \\\\\\\\server\\\\share\\\\input \\
+    --output-location \\\\\\\\server\\\\share\\\\output \\
+    --file-type csv \\
+    --db-host localhost --db-port 5432 \\
+    --db-user admin --db-password secret \\
+    --db-name employee_db --db-table employee \\
+    --db-driver "PostgreSQL Unicode"
+
+  # Load JSON files from local directory
+  python main.py \\
+    --input-location ./test_data \\
+    --output-location ./output \\
+    --file-type json \\
+    --db-host 192.168.1.100 --db-port 5432 \\
+    --db-user etl_user --db-password pass123 \\
+    --db-name prod_db --db-table employee \\
+    --db-driver "PostgreSQL Unicode"
+
+  # Process Parquet files (with alternative ANSI driver)
+  python main.py \\
+    --input-location ./data/parquet \\
+    --output-location ./data/processed \\
+    --file-type parquet \\
+    --db-host localhost --db-port 5432 \\
+    --db-user admin --db-password secret \\
+    --db-name employee_db --db-table employee \\
+    --db-driver "PostgreSQL ANSI"
         """,
     )
 
@@ -482,6 +515,12 @@ Examples:
         required=True,
         help="PostgreSQL target table name",
     )
+    parser.add_argument(
+        "--db-driver",
+        required=True,
+        default="PostgreSQL Unicode",
+        help="ODBC driver name for PostgreSQL (e.g., 'PostgreSQL Unicode', 'PostgreSQL ANSI', 'PostgreSQL ANSI(x64)', 'PostgreSQL Unicode(x64)')",
+    )
 
     args = parser.parse_args()
 
@@ -497,8 +536,10 @@ Examples:
             user=args.db_user,
             password=args.db_password,
             database=args.db_name,
+            driver=args.db_driver,
         )
         print(f"Database loading enabled: {args.db_host}:{args.db_port}/{args.db_name}")
+        print(f"ODBC Driver: {args.db_driver}")
 
         etl_process(
             input_location=args.input_location,

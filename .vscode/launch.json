@@ -28,7 +28,9 @@
                 "--db-name",
                 "app_db",
                 "--db-table",
-                "employee"
+                "employee",
+                "--db-driver",
+                "PostgreSQL Unicode"
             ]
         },
         {
@@ -55,7 +57,9 @@
                 "--db-name",
                 "app_db",
                 "--db-table",
-                "employee"
+                "employee",
+                "--db-driver",
+                "PostgreSQL Unicode"
             ]
         },
         {
@@ -82,7 +86,9 @@
                 "--db-name",
                 "app_db",
                 "--db-table",
-                "employee"
+                "employee",
+                "--db-driver",
+                "PostgreSQL Unicode"
             ]
         },
         {
@@ -109,7 +115,9 @@
                 "--db-name",
                 "app_db",
                 "--db-table",
-                "employee"
+                "employee",
+                "--db-driver",
+                "PostgreSQL Unicode"
             ]
         }
     ]
